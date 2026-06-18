@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap'); /*texto normal(p)*/
+@import url('https://fonts.googleapis.com/css2?family=Charm:wght@400;700&family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap'); /*H1*/ 
+@import url('https://fonts.googleapis.com/css2?family=Charm:wght@400;700&family=Croissant+One&family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap'); /*h2*/ 
+
+/*limpar as configurações do navegador*/
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.container{
+    display: flex; /*cria duas colunas iguais*/
+    gap: 20px; /*espaçamento entre colunas*/
+}
+
+.bloco{
+    background-color: rgb(238, 113, 113);
+    flex: 1; /*cada bloco ocupa o mesmo espaço*/
+    padding: 20px; /*espaçamento interno*/
+    border-radius: 10px; /*bordas arredondadas*/
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1); /*sombra nas quatros direções para dar profunfidade*/
+}
+
+
+h2.texto{
+    font-family: "Google Sans Code", sans-serif;
+    text-align: center;
+    font-size: 2em;
+}
+
+h1{
+    font-size: 70px;
+    font-family: "Charm", sans-serif;
+    text-align: center;
+    color: #206609; /* Verde escuro do banner */
+    font-weight: bold;
+}
+
+h2{
+    font-family: "Google Sans Code", sans-serif;
+    font-size: 30px;
+    color: #610F0F; /* Vinho / Vermelho escuro */
+    text-align: left;
+}
+
+h3{
+    color: #610F0F;
+}
+
+p{
+    font-family: "Sour Gummy", sans-serif;
+    font-size: 20px;
+    color: #2B2B2B; /* Grafite escuro, excelente para leitura */
+}
+
+li{
+    font-family: "Sour Gummy", sans-serif;
+    font-size: 20px;
+    color: #2B2B2B; /* Grafite escuro, excelente para leitura */
+}
+
+
+ul, ol{
+    list-style-position: inside;
+}
+
+.estrela{
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    height: 250px;          /* Fixamos uma altura menor para não ficar muito grande */
+    object-fit: contain;    /* CRUCIAL: Faz a imagem inteira aparecer sem cortes, adaptando-se ao espaço */
+    border-radius: 5px;     /* Mantém as bordas levemente arredondadas */
+}
+
+
+img {
+    display: block;
+    margin: 0 auto;
+    width: 100%;       /* Faz a imagem ocupar toda a largura disponível do bloco */
+    max-height: 350px; /* Define uma altura máxima padrão idêntica para ambas */
+    object-fit: contain; /* Garante que a imagem se ajuste sem ficar distorcida ou esticada */
+    border-radius: 5px;/* Opcional: deixa as bordas das imagens levemente arredondadas */
+}
+
+header{
+    background: linear-gradient(to right, #206609, #CCC733, #C42121);
+}
+
+footer{
+    background: linear-gradient(to right, #206609, #CCC733, #C42121);
+    display: block;
+    font-family: "Sour Gummy", sans-serif;
+    color: rgb(117, 69, 84);
+    text-align: center;
+}
+
+h6{
+    text-align: right;
+    padding-right: 2px;
+    color: rgb(80, 24, 24);
+}
+
+div{
+    background-color: rgb(124, 176, 113);
+    display: block;
+    margin: 0 auto;
+    text-align: justify;
+    width: 85%;
+    padding: 2%;
+    border-radius: 40px;
+    font-family: "Sour Gummy", sans-serif;
+    font-size: 16px;
+}
+
+body{
+    background-color: rgb(221, 203, 149);
+}
+
+@media (min-width: 320px) and (max-width: 768px) {
+    .container {
+        /* No celular, os elementos ficam um abaixo do outro */
+        flex-direction: column; 
+    }
+    
+    body {
+        font-size: 14px; /* Diminui um pouco a letra se necessário */
+    }
+}
